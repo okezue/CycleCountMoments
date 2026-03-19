@@ -1,0 +1,12 @@
+/.lake
+*.aux
+*.bbl
+*.blg
+*.log
+*.out
+*.pdf
+*.spl
+*.synctex.gz
+paper.tex
+refs.bib
+*_aristotle.lean
